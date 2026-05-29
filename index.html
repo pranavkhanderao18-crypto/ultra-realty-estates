@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ultra Realty Estates - Luxury Living in South Delhi</title>
+<meta name="description" content="Ultra Realty Estates in New Delhi. Luxury Living in South Delhi. Call 9811986111.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--p:#1a237e;--pl:#1a237e22;--d:#0a0a0f;--c:#12121a;--t:#e0e0e0;--tm:#999;--a:gold}
+body{font-family:'Inter',sans-serif;background:var(--d);color:var(--t);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.ctn{max-width:1200px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;width:100%;z-index:100;background:rgba(10,10,15,.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.05);transition:.3s}
+nav .ctn{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-size:1.4rem;font-weight:800;background:linear-gradient(135deg,var(--p),var(--a));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nl{display:flex;gap:32px;list-style:none}
+.nl a{font-size:.9rem;font-weight:500;opacity:.7;transition:.3s}
+.nl a:hover{opacity:1;color:var(--a)}
+.cta{background:var(--p);color:#fff;padding:10px 24px;border-radius:50px;font-weight:600;font-size:.85rem;transition:.3s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 8px 25px #1a237e44}
+.mb{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1587474260584-136574528ed5?w=1600') center/cover;filter:brightness(.3)}
+.hero-ol{position:absolute;inset:0;background:linear-gradient(135deg,#1a237ecc 0%,rgba(10,10,15,.9) 100%)}
+.hero-c{position:relative;z-index:2;padding-top:80px}
+.badge{display:inline-block;background:rgba(255,255,255,.1);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.15);padding:8px 20px;border-radius:50px;font-size:.8rem;font-weight:500;margin-bottom:24px;animation:fadeIn 1s}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:900;line-height:1.1;margin-bottom:20px;animation:fadeIn 1s .2s both}
+.hero h1 span{background:linear-gradient(135deg,var(--a),#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:1.15rem;opacity:.8;max-width:560px;line-height:1.7;margin-bottom:36px;animation:fadeIn 1s .4s both}
+.hb{display:flex;gap:16px;flex-wrap:wrap;animation:fadeIn 1s .6s both}
+.bp{background:var(--a);color:#000;padding:14px 36px;border-radius:50px;font-weight:700;font-size:.95rem;transition:.3s;display:inline-flex;align-items:center;gap:8px}
+.bp:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(255,215,0,.3)}
+.bs{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;padding:14px 36px;border-radius:50px;font-weight:600;font-size:.95rem;transition:.3s}
+.bs:hover{background:rgba(255,255,255,.15)}
+.hs{display:flex;gap:48px;margin-top:60px;padding-top:40px;border-top:1px solid rgba(255,255,255,.1);animation:fadeIn 1s .8s both}
+.st h3{font-size:2.2rem;font-weight:800;background:linear-gradient(135deg,var(--a),#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.st p{font-size:.85rem;opacity:.6;margin-top:4px}
+section{padding:100px 0}
+.sl{color:var(--a);font-size:.8rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+.stt{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;margin-bottom:16px}
+.sts{font-size:1.05rem;opacity:.6;max-width:560px;line-height:1.7}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:48px}
+.sc{background:var(--c);border:1px solid rgba(255,255,255,.06);border-radius:20px;padding:36px;transition:.4s;position:relative;overflow:hidden}
+.sc:hover{transform:translateY(-8px);border-color:#1a237e44;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.sc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--p),var(--a));transform:scaleX(0);transition:.4s;transform-origin:left}
+.sc:hover::before{transform:scaleX(1)}
+.si{width:56px;height:56px;background:var(--pl);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px}
+.sc h3{font-size:1.2rem;font-weight:700;margin-bottom:10px}
+.sc p{font-size:.9rem;opacity:.6;line-height:1.6}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px;margin-top:48px}
+.pc{background:var(--c);border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.06);transition:.4s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.pi{height:220px;background-size:cover;background-position:center;position:relative}
+.pi .bd{position:absolute;top:16px;left:16px;background:var(--p);color:#fff;padding:6px 14px;border-radius:50px;font-size:.75rem;font-weight:600}
+.pn{padding:24px}
+.pn h3{font-size:1.15rem;font-weight:700;margin-bottom:6px}
+.pn .loc{font-size:.85rem;opacity:.5;margin-bottom:12px}
+.pm{display:flex;gap:20px;font-size:.8rem;opacity:.6;margin-bottom:16px}
+.pp{font-size:1.3rem;font-weight:800;color:var(--a)}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-top:48px}
+.tc{background:var(--c);border:1px solid rgba(255,255,255,.06);border-radius:20px;padding:32px}
+.stars{color:var(--a);font-size:1rem;margin-bottom:16px}
+.tc p{font-size:.95rem;opacity:.7;line-height:1.7;margin-bottom:20px;font-style:italic}
+.ta{font-weight:600;font-size:.9rem}
+.tr{font-size:.8rem;opacity:.4}
+.cs{background:linear-gradient(135deg,var(--p),#1a237edd);border-radius:24px;padding:80px 48px;text-align:center;margin:0 24px}
+.cs h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;margin-bottom:16px;color:#fff}
+.cs p{font-size:1.05rem;opacity:.8;margin-bottom:32px;color:#fff}
+.cs .bp{background:#fff;color:var(--p)}
+footer{padding:60px 0 30px;border-top:1px solid rgba(255,255,255,.06)}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.fb .logo{margin-bottom:16px;display:block}
+.fb p{font-size:.9rem;opacity:.5;line-height:1.7}
+.fc h4{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:20px;color:var(--a)}
+.fc a{display:block;font-size:.9rem;opacity:.5;margin-bottom:10px;transition:.3s}
+.fc a:hover{opacity:1;color:var(--a)}
+.fbot{text-align:center;padding-top:30px;border-top:1px solid rgba(255,255,255,.06);font-size:.8rem;opacity:.4}
+@media(max-width:768px){
+.nl{display:none}.mb{display:block}.hs{flex-direction:column;gap:20px}.fg{grid-template-columns:1fr}.pg{grid-template-columns:1fr}.cs{margin:0 12px;padding:48px 24px}
+}
+</style>
+</head>
+<body>
+<nav><div class="ctn">
+<span class="logo">Ultra Realty Estates</span>
+<ul class="nl"><li><a href="#svc">Services</a></li><li><a href="#prop">Properties</a></li><li><a href="#rev">Reviews</a></li><li><a href="#cntc">Contact</a></li></ul>
+<a href="tel:9811986111" class="cta">&#128222; Call Now</a>
+<button class="mb" onclick="document.querySelector('.nl').style.display=this.d?'none':'flex';this.d=!this.d">&#9776;</button>
+</div></nav>
+
+<section class="hero"><div class="hero-bg"></div><div class="hero-ol"></div>
+<div class="ctn hero-c">
+<div class="badge">&#127942; Rated 4.9&#11088; on Google (86 Reviews)</div>
+<h1>Luxury Living<br><span>in South Delhi</span></h1>
+<p>Founded by Mr. Raghav Chopra, Ultra Realty Estates specializes in luxury builder floors, villas, and kothis in prime South Delhi locations — GK-1, GK-2, Safdarjung Enclave, Green Park, and Vasant Vihar.</p>
+<div class="hb"><a href="tel:9811986111" class="bp">&#128222; Contact Us Today</a><a href="#prop" class="bs">View Properties &#8594;</a></div>
+<div class="hs">
+<div class="st"><h3>86+</h3><p>Google Reviews</p></div>
+<div class="st"><h3>4.9&#11088;</h3><p>Star Rating</p></div>
+<div class="st"><h3>New Delhi</h3><p>Serving Since 2005</p></div>
+</div>
+</div></section>
+
+<section id="svc"><div class="ctn">
+<div class="sl">What We Offer</div><div class="stt">Our Services</div>
+<div class="sts">Comprehensive real estate solutions tailored to your needs in Greater Kailash, New Delhi</div>
+<div class="sg">
+<div class="sc"><div class="si">&#127968;</div><h3>Residential Sales</h3><p>Find your dream home from our curated selection of apartments, villas, and independent houses across New Delhi.</p></div>
+<div class="sc"><div class="si">&#127970;</div><h3>Commercial Properties</h3><p>Premium office spaces, retail shops, and commercial establishments in prime locations of Greater Kailash.</p></div>
+<div class="sc"><div class="si">&#128273;</div><h3>Rental Solutions</h3><p>Hassle-free rental services for both tenants and landlords. We match the right people with the right properties.</p></div>
+<div class="sc"><div class="si">&#128200;</div><h3>Property Consulting</h3><p>Expert market analysis, property valuation, and investment advisory from our experienced team.</p></div>
+<div class="sc"><div class="si">&#128221;</div><h3>Legal Assistance</h3><p>Complete documentation support, registration guidance, and legal verification for all transactions.</p></div>
+<div class="sc"><div class="si">&#128176;</div><h3>Loan Assistance</h3><p>We help you secure the best home loan deals through our network of banks and financial institutions.</p></div>
+</div></div></section>
+
+<section id="prop" style="background:#08080d"><div class="ctn">
+<div class="sl">Featured Listings</div><div class="stt">Premium Properties</div>
+<div class="sts">Handpicked properties in the best locations of New Delhi</div>
+<div class="pg">
+<div class="pc"><div class="pi" style="background-image:url('https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=800')"><span class="bd">Premium</span></div><div class="pn"><h3>3 BHK Luxury Apartment</h3><div class="loc">&#128205; Greater Kailash, New Delhi</div><div class="pm"><span>&#128719; 3 BHK</span><span>&#128207; 1450 sq.ft</span><span>&#127961; Furnished</span></div><div class="pp">&#8377; 1.85 Cr</div></div></div>
+<div class="pc"><div class="pi" style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800')"><span class="bd">Exclusive</span></div><div class="pn"><h3>Independent Villa</h3><div class="loc">&#128205; Prime Location, New Delhi</div><div class="pm"><span>&#128719; 4 BHK</span><span>&#128207; 2800 sq.ft</span><span>&#127961; Semi-Furnished</span></div><div class="pp">&#8377; 3.50 Cr</div></div></div>
+<div class="pc"><div class="pi" style="background-image:url('https://images.unsplash.com/photo-1497215842964-222b430dc094?w=800')"><span class="bd">Commercial</span></div><div class="pn"><h3>Office Space</h3><div class="loc">&#128205; Business Hub, New Delhi</div><div class="pm"><span>&#127970; Office</span><span>&#128207; 950 sq.ft</span><span>&#127961; Bare Shell</span></div><div class="pp">&#8377; 45,000/mo</div></div></div>
+</div></div></section>
+
+<section id="rev"><div class="ctn">
+<div class="sl">Client Love</div><div class="stt">What Our Clients Say</div>
+<div class="sts">86+ happy clients and counting</div>
+<div class="tg">
+<div class="tc"><div class="stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div><p>"Exceptional service! Ultra Realty Estates helped us find our dream apartment in Greater Kailash. Professional and transparent throughout."</p><div class="ta">Rahul Sharma</div><div class="tr">Homebuyer</div></div>
+<div class="tc"><div class="stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div><p>"Best real estate agency in New Delhi. They understood our requirements perfectly and showed us exactly what we needed."</p><div class="ta">Priya Mehta</div><div class="tr">Property Investor</div></div>
+<div class="tc"><div class="stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div><p>"Quick and hassle-free rental experience. The team at Ultra Realty Estates is very knowledgeable about the Greater Kailash market."</p><div class="ta">Amit Patel</div><div class="tr">Tenant</div></div>
+</div></div></section>
+
+<section id="cntc"><div class="cs">
+<h2>Ready to Find Your Dream Property?</h2>
+<p>Contact Ultra Realty Estates today. Serving Greater Kailash, New Delhi with 4.9&#11088; excellence.</p>
+<a href="tel:9811986111" class="bp">&#128222; Call 9811986111</a>
+</div></section>
+
+<footer><div class="ctn">
+<div class="fg">
+<div class="fb"><span class="logo">Ultra Realty Estates</span><p>Founded by Mr. Raghav Chopra, Ultra Realty Estates specializes in luxury builder floors, villas, and kothis in prime South Delhi locations — GK-1, GK-2, Safdarjung Enclave, Green Park, and Vasant Vihar.</p></div>
+<div class="fc"><h4>Services</h4><a href="#svc">Residential</a><a href="#svc">Commercial</a><a href="#svc">Rentals</a><a href="#svc">Consulting</a></div>
+<div class="fc"><h4>Company</h4><a href="#">About Us</a><a href="#rev">Reviews</a><a href="#prop">Properties</a><a href="#cntc">Contact</a></div>
+<div class="fc"><h4>Contact</h4><a href="tel:9811986111">&#128222; 9811986111</a><a>&#128205; Greater Kailash, New Delhi</a><a>&#128231; info@06ultrarealtyestates.com</a></div>
+</div>
+<div class="fbot">&copy; 2025 Ultra Realty Estates. All Rights Reserved.</div>
+</div></footer>
+<script>
+window.addEventListener('scroll',()=>{document.querySelector('nav').style.background=scrollY>50?'rgba(10,10,15,.95)':'rgba(10,10,15,.85)'});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'})});});
+</script>
+</body></html>
